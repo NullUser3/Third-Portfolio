@@ -18,16 +18,17 @@ export default function SmoothScroll({
       duration: 2,
       smoothWheel: true,
       anchors: true,
-      stopInertiaOnNavigate:true
+      stopInertiaOnNavigate: true,
+      autoRaf: false,
     });
 
     window.lenis = lenis;
 
     lenis.on("scroll", ScrollTrigger.update);
 
-    function update(time: number) {
+    const update = (time: number) => {
       lenis.raf(time * 1000);
-    }
+    };
 
     gsap.ticker.add(update);
     gsap.ticker.lagSmoothing(0);
