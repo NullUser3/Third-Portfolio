@@ -26,7 +26,7 @@
   "hero": {
     "heading": {"top":"FULLSTACK","bottom":"DEVELOPER"},
     "title": "Hi, I'm Ahmed, a Passionate Web Developer",
-    "description": "I'm <name>Ahmed</name>, a Full-Stack Developer with 2+ years of experience in building web apps. I'm passionate about coding and building modern apps with the most recent technologies.",
+    "description": "I'm <name>Ahmed</name>, a Full-Stack Developer with 1+ years of experience in building web apps. I'm passionate about coding and building modern apps with the most recent technologies.",
     
     "actions": {
       "myWork": "My Work",
@@ -45,7 +45,7 @@
   "about": {
     "title": "Introduction",
     "introduction":"Hi my name is Ahmed Mohamed",
-    "description": "I'm a Full-Stack Developer with a B.S. in <degree>Software Engineering</degree> (2023 graduate) and 2+ years of experience building responsive, scalable web applications across modern stacks. Skilled in JavaScript, TypeScript, React, Next.js, Spring Boot, Laravel, Node.js, Tailwind CSS, MySQL, and RESTful API development."
+    "description": "I'm a Full-Stack Developer with a B.S. in <degree>Software Engineering</degree> (2023 graduate) and 1+ years of experience building responsive, scalable web applications across modern stacks. Skilled in JavaScript, TypeScript, React, Next.js, Spring Boot, Laravel, Node.js, Tailwind CSS, MySQL, and RESTful API development."
     , "descriptionBottom": "Continuously learning and adapting—comfortable with Git, modern tooling, and deploying full-stack applications to platforms like Vercel and Netlify."
   },
 

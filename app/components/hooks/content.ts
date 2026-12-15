@@ -30,7 +30,7 @@ export const content = {
     "CSS",
   ],
   title:"Hi, I'm Ahmed, a Passionate Web Developer",
-  about: "I'm Ahmed a Full-Stack Developer with 2+ years of experience in building web apps, i'm passionate about coding and building modern apps with the most recent technologies",
+  about: "I'm Ahmed a Full-Stack Developer with 1+ years of experience in building web apps, i'm passionate about coding and building modern apps with the most recent technologies",
   frameworks: [
     "React",
     "Next.js",

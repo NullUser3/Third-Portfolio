@@ -33,7 +33,10 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata" });
 
+
   return {
+
+    
     metadataBase: new URL("https://ahmedalamin.com"),
     title: {
   default: t("title"),
@@ -81,6 +84,10 @@ export async function generateMetadata({
       googleBot: { index: true, follow: true },
     },
     
+    verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION,
+  },
+
   };
 }
 
