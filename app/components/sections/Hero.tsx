@@ -184,7 +184,7 @@ const t = useTranslations('hero');
 >
   <div className="slide-up-and-fade text-center md:text-right rtl:md:text-left rtl:text-right">
     <h5 className="text-3xl font-anton sm:text-3xl md:text-4xl  text-primary mb-1.5">
-      2 +
+      1 +
     </h5>
     <p className="text-sm max-w-[80px] sm:max-w-none sm:text-base text-foreground/70">
       {t('stats.experience')}
